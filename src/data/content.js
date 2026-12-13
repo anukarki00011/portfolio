@@ -57,8 +57,8 @@ export const projects = [
     live: null,
     screenshots: [
       'connectsphere.jpeg',
-      'connectsphere-2.png',
-      'connectsphere-3.png',
+      // 'connectsphere-2.png',
+      // 'connectsphere-3.png',
     ],
     layout: 'feature',
     tint: 'lavender',
