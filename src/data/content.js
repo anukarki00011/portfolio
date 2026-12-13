@@ -57,7 +57,7 @@ export const projects = [
     live: null,
     screenshots: [
       'connectsphere.jpeg',
-      // 'connectsphere-2.png',
+      'connectsphere2.png',
       // 'connectsphere-3.png',
     ],
     layout: 'feature',
@@ -90,7 +90,7 @@ export const projects = [
     tech: ['Flutter', 'Firebase', 'Firestore', 'Provider'],
     github: 'https://github.com/anukarki00011/SpendWise',
     live: null,
-    screenshots: ['spendwise.png', 'spendwise-2.png'],
+    screenshots: ['spendwise.png', 'spendwise2.png'],
     layout: 'split',
     tint: 'blue',
     detail: {
