@@ -6,7 +6,7 @@ export default function Exploring() {
   return (
     <section className="section container reveal" ref={ref}>
       <div className="section-head">
-        <span className="section-num">05 — lately</span>
+        <span className="section-num">06 — lately</span>
         <h2 className="section-title">
           Things I'm <em>figuring out.</em>
         </h2>

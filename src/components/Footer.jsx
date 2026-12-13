@@ -17,6 +17,9 @@ export default function Footer() {
           >
             LinkedIn
           </a>
+          <a href="/Anu-Karki-CV.pdf" download="Anu-Karki-CV.pdf">
+            CV
+          </a>
         </div>
       </div>
     </footer>

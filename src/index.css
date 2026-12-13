@@ -477,6 +477,20 @@ em {
   transform: translateY(-2px);
 }
 
+.btn-cv {
+  background: var(--accent-soft);
+  border: 1px solid color-mix(in srgb, var(--accent) 25%, var(--border));
+  color: var(--accent);
+}
+
+.btn-cv:hover {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
 /* Hero visual: phone */
 .hero-visual {
   position: relative;
@@ -4307,5 +4321,325 @@ em {
 
   .case-visual .case-shot {
     max-width: 130px;
+  }
+}
+
+/* ============================================================
+   RÉSUMÉ
+   ============================================================ */
+
+.resume-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(280px, 0.85fr);
+  gap: 3rem;
+  align-items: start;
+}
+
+.resume-main {
+  display: flex;
+  flex-direction: column;
+  gap: 2.25rem;
+}
+
+.resume-summary {
+  font-family: var(--font-display);
+  font-size: clamp(1.08rem, 1.6vw, 1.32rem);
+  line-height: 1.55;
+  letter-spacing: -0.015em;
+  color: var(--ink);
+  max-width: 56ch;
+  padding-left: 1.25rem;
+  border-left: 2px solid var(--accent);
+}
+
+.resume-label {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+  margin-bottom: 0.9rem;
+}
+
+.resume-edu {
+  list-style: none;
+}
+
+.resume-edu li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 1.5rem;
+  align-items: baseline;
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.resume-edu li:first-child {
+  border-top: 1px solid var(--border);
+}
+
+.resume-edu-main {
+  display: flex;
+  flex-direction: column;
+  gap: 0.18rem;
+}
+
+.resume-edu-degree {
+  font-family: var(--font-display);
+  font-size: 1.08rem;
+  font-weight: 500;
+  letter-spacing: -0.015em;
+  color: var(--ink);
+}
+
+.resume-edu-school {
+  font-size: 0.86rem;
+  color: var(--ink-muted);
+}
+
+.resume-edu-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.2rem;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.03em;
+  color: var(--ink-faint);
+  white-space: nowrap;
+}
+
+.resume-edu-score {
+  color: var(--ink-muted);
+}
+
+.resume-split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+.resume-tags {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.resume-tags li {
+  font-family: var(--font-mono);
+  font-size: 0.69rem;
+  padding: 0.34rem 0.7rem;
+  border-radius: 999px;
+  background: var(--bg-alt);
+  border: 1px solid var(--border);
+  color: var(--ink-muted);
+}
+
+.resume-card {
+  position: sticky;
+  top: 100px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+}
+
+.resume-paper {
+  position: relative;
+  margin: 1.25rem 1.25rem 0;
+  padding: 1.35rem 1.35rem 1.5rem;
+  min-height: 190px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  background: #fdfbf6;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  box-shadow: 0 10px 24px rgba(30, 28, 25, 0.08);
+  overflow: hidden;
+}
+
+[data-theme='dark'] .resume-paper {
+  background: #2a2824;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.3);
+}
+
+.resume-paper::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 4px;
+  background: var(--accent);
+  opacity: 0.75;
+}
+
+.resume-paper-name {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+
+.resume-paper-role {
+  font-family: var(--font-mono);
+  font-size: 0.58rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.resume-paper-rule {
+  height: 1px;
+  background: var(--border);
+  margin: 0.55rem 0 0.35rem;
+}
+
+.resume-paper-line {
+  height: 5px;
+  width: 84%;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--ink-faint) 32%, transparent);
+}
+
+.resume-paper-line.is-wide {
+  width: 100%;
+}
+
+.resume-paper-line.is-short {
+  width: 58%;
+}
+
+.resume-paper-badge {
+  position: absolute;
+  right: 0.9rem;
+  bottom: 0.85rem;
+  font-family: var(--font-mono);
+  font-size: 0.56rem;
+  letter-spacing: 0.12em;
+  padding: 0.22rem 0.45rem;
+  border-radius: 4px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  border: 1px solid color-mix(in srgb, var(--accent) 22%, transparent);
+}
+
+.resume-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  padding: 1.35rem 1.4rem 1.5rem;
+}
+
+.resume-card-title {
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+
+.resume-card-meta {
+  font-size: 0.76rem;
+  color: var(--ink-muted);
+}
+
+.resume-includes {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.38rem;
+  margin: 0.5rem 0 0.75rem;
+}
+
+.resume-includes li {
+  position: relative;
+  padding-left: 1rem;
+  font-size: 0.82rem;
+  line-height: 1.45;
+  color: var(--ink-muted);
+}
+
+.resume-includes li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  font-size: 0.72rem;
+  color: var(--accent);
+}
+
+.resume-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.resume-actions .btn {
+  justify-content: center;
+}
+
+@media (max-width: 960px) {
+  .resume-grid {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .resume-card {
+    position: static;
+    max-width: 460px;
+  }
+}
+
+@media (max-width: 720px) {
+  .resume-summary {
+    font-size: 1.05rem;
+    padding-left: 1rem;
+  }
+
+  .resume-split {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+  }
+
+  .resume-edu li {
+    gap: 1rem;
+  }
+
+  .resume-edu-degree {
+    font-size: 1rem;
+  }
+
+  .resume-edu-school {
+    font-size: 0.82rem;
+  }
+
+  .resume-edu-meta {
+    font-size: 0.64rem;
+  }
+
+  .resume-card {
+    max-width: none;
+  }
+}
+
+@media (max-width: 420px) {
+  .resume-edu li {
+    grid-template-columns: 1fr;
+    gap: 0.35rem;
+  }
+
+  .resume-edu-meta {
+    flex-direction: row;
+    align-items: baseline;
+    gap: 0.5rem;
+  }
+
+  .resume-paper {
+    min-height: 170px;
   }
 }

@@ -136,6 +136,48 @@ export const exploring = [
   'Preparing for the next chapter',
 ];
 
+export const resume = {
+  file: '/Anu-Karki-CV.pdf',
+  fileName: 'Anu-Karki-CV.pdf',
+  updated: 'September 2026',
+  role: 'Flutter Developer',
+  location: 'Lalitpur, Nepal',
+  summary:
+    'BCA graduate with hands-on experience in application development through academic projects and an IT internship. Experienced in building web and mobile applications, working with APIs, and developing database-driven features — with a focus on practical, user-centered software.',
+  education: [
+    {
+      degree: 'Bachelor of Computer Application (BCA)',
+      school: 'Citizen College, Pokhara University',
+      period: '2022 — 2026',
+      score: 'Graduate',
+    },
+    {
+      degree: 'NEB (+2)',
+      school: 'New Horizon English Secondary School',
+      period: '2021',
+      score: '3.52 GPA',
+    },
+    {
+      degree: 'SEE',
+      school: 'Gyan Punj Bidhya Mandir Secondary School',
+      period: '2019',
+      score: '3.95 GPA',
+    },
+  ],
+  languages: ['English', 'Nepali', 'Hindi'],
+  strengths: [
+    'Leadership & team coordination',
+    'Clear communication',
+    'Problem solving',
+  ],
+  includes: [
+    'Profile & technical skills',
+    'Internship experience',
+    'Projects & education',
+    'Languages & strengths',
+  ],
+};
+
 export const journey = [
   { label: 'BCA', year: '2022 — 2026' },
   { label: 'Internship', year: '2025' },

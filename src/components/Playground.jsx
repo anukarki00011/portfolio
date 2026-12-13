@@ -18,7 +18,7 @@ export default function Playground() {
   return (
     <section className="section container reveal" ref={ref}>
       <div className="section-head">
-        <span className="section-num">06 — playground</span>
+        <span className="section-num">07 — playground</span>
         <h2 className="section-title">
           A small <em>toy</em> to poke at.
         </h2>

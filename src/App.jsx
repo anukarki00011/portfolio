@@ -5,6 +5,7 @@ import About from './components/About.jsx';
 import Skills from './components/Skills.jsx';
 import Projects from './components/Projects.jsx';
 import Experience from './components/Experience.jsx';
+import Resume from './components/Resume.jsx';
 import Exploring from './components/Exploring.jsx';
 import Playground from './components/Playground.jsx';
 import Contact from './components/Contact.jsx';
@@ -32,6 +33,7 @@ export default function App() {
         <Skills />
         <Projects />
         <Experience />
+        <Resume />
         <Exploring />
         <Playground />
         <Contact />

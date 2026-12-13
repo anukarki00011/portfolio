@@ -120,7 +120,7 @@ export default function Contact() {
   return (
     <section id="contact" className="section container reveal" ref={ref}>
       <div className="section-head">
-        <span className="section-num">07 — contact</span>
+        <span className="section-num">08 — contact</span>
         <h2 className="section-title">
           Have an idea <em>worth building?</em>
         </h2>

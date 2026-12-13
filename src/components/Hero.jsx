@@ -35,6 +35,13 @@ export default function Hero() {
           <a href="#projects" className="btn btn-primary">
             View my work <span className="arrow">→</span>
           </a>
+          <a
+            href="/Anu-Karki-CV.pdf"
+            download="Anu-Karki-CV.pdf"
+            className="btn btn-cv"
+          >
+            Download CV <span aria-hidden="true">↓</span>
+          </a>
           <a href="#contact" className="btn btn-ghost">
             Let's talk
           </a>
