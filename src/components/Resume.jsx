@@ -7,7 +7,7 @@ export default function Resume() {
   return (
     <section id="resume" className="section container reveal" ref={ref}>
       <div className="section-head">
-        <span className="section-num">05 — résumé</span>
+        <span className="section-num">05 — resume</span>
         <h2 className="section-title">
           The whole story, <em>on one page.</em>
         </h2>

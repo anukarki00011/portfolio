@@ -6,7 +6,7 @@ const links = [
   { id: 'about', label: 'About', href: '#about' },
   { id: 'projects', label: 'Projects', href: '#projects' },
   { id: 'experience', label: 'Experience', href: '#experience' },
-  { id: 'resume', label: 'Résumé', href: '#resume' },
+  { id: 'resume', label: 'Resume', href: '#resume' },
   { id: 'contact', label: 'Contact', href: '#contact' },
 ];
 
